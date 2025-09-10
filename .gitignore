@@ -1,0 +1,21 @@
+# Python / FastAPI backend dependencies
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+env/
+
+# Frontend dependencies and build files
+frontend/node_modules/
+frontend/dist/
+frontend/.DS_Store
+frontend/coverage/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# IDE configuration files
+.vscode/
+.idea/
